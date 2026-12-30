@@ -9,6 +9,8 @@ Built for local AI agents (Antigravity CLI, Claude Code, Cursor) to read receive
 
 Read the design essay: [Giving AI Agents Telegram Access Without Handing Over Your Account](https://wjkoh.com/posts/compile-time-read-only-telegram-mcp/).
 
+Companion tool: [tgdraft](https://github.com/wjkoh/tgdraft) stages cloud-synced Telegram reply drafts without ever sending messages.
+
 ## Security Guarantees
 
 1. **Minimal dependency tree:** Only two direct external Go modules (`github.com/gotd/td` and `github.com/modelcontextprotocol/go-sdk`), zero CGO, static binary.
